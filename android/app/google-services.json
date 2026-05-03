@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "509323700579",
+    "project_id": "keikoucan-log",
+    "storage_bucket": "keikoucan-log.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:509323700579:android:a1b7601be212e8e3098b56",
+        "android_client_info": {
+          "package_name": "com.example.keikoucan_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4dmSto7az-8dpclz5WovCVkeWdBovI3Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
